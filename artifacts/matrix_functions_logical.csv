@@ -1,0 +1,11 @@
+ID,EPS_Logical/Acquisition,EPS_Logical/Acquisition/DriverObservation,EPS_Logical/Acquisition/DriverValidation,EPS_Logical/Acquisition/ResourceAssessment,EPS_Logical/Acquisition/VehicleObservation,EPS_Logical/Assistance,EPS_Logical/Assistance/AssistDemandManager,EPS_Logical/Assistance/EffortDelivery,EPS_Logical/Assistance/EnvelopeProtection,EPS_Logical/Services,EPS_Logical/Services/DiagnosticService,EPS_Logical/Services/VehicleGateway,EPS_Logical/Supervision,EPS_Logical/Supervision/FaultSupervisor,EPS_Logical/Supervision/ModeManager,EPS_Logical/Supervision/SafetyGate
+SenseDriver,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+SenseVehicle,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+AssessResources,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+ArbitrateMode,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0
+ComputeAssist,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+LimitAssist,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+DeliverAssist,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+MonitorSafety,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
+CommunicateStatus,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+ManageDiagnostics,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
