@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/meta/19700101 http://schema.mathworks.com/mf0/systemcomposer_property/2.13 http://schema.mathworks.com/mf0/systemcomposer_services_proxy/1.2">
-  <systemcomposer.services.proxy.ModelIdentifier type="systemcomposer.services.proxy.ModelIdentifier" uuid="a8e466c6-b4c3-45f1-b17b-6aa5c33cefe1">
-    <URI>EPS_Profile</URI>
-    <modelType>PROFILE_MODEL</modelType>
-  </systemcomposer.services.proxy.ModelIdentifier>
   <systemcomposer.profile.Profile type="systemcomposer.profile.Profile" uuid="48d9a621-ef6c-4d23-8b23-a031ac9321a9">
     <prototypes type="systemcomposer.profile.Prototype" uuid="8bdb51f5-8715-4ca6-bed9-26ce5dc99aa5">
       <appliesTo>Component</appliesTo>
+      <componentHeaderColor type="systemcomposer.profile.RGBValueStruct">
+        <BLUE>255</BLUE>
+        <GREEN>255</GREEN>
+      </componentHeaderColor>
       <p_Name>SoftwareFunction</p_Name>
       <defaultStereotypeMap type="systemcomposer.profile.DefaultStereotypeMap" uuid="2cb12b06-ba1d-48fe-a941-38f24eb68ca7"/>
       <metaAttributes type="mf.zero.meta.AttributeMap" uuid="e52a85c2-8044-4b10-8307-21221fded5f3"/>
@@ -66,6 +66,10 @@
     </prototypes>
     <prototypes type="systemcomposer.profile.Prototype" uuid="b4c13d18-da2f-40ef-96de-764b0c20dfa1">
       <appliesTo>Component</appliesTo>
+      <componentHeaderColor type="systemcomposer.profile.RGBValueStruct">
+        <BLUE>189</BLUE>
+        <GREEN>114</GREEN>
+      </componentHeaderColor>
       <p_Name>SoftwareSubsystem</p_Name>
       <defaultStereotypeMap type="systemcomposer.profile.DefaultStereotypeMap" uuid="6d6ceb24-6944-4550-ba15-b26f4ead445d"/>
       <metaAttributes type="mf.zero.meta.AttributeMap" uuid="0782b9a0-c43e-4014-b962-6193fab8c302"/>
@@ -206,10 +210,15 @@
       <min>0</min>
       <p_Name>uint8</p_Name>
     </valueTypes>
-    <p_Name>EPS_Profile</p_Name>
+    <p_Name>EPS_Profile_completed</p_Name>
     <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="840f84d2-c715-4ab6-9ebc-468237d46a03"/>
   </systemcomposer.profile.Profile>
+  <systemcomposer.services.proxy.ModelIdentifier type="systemcomposer.services.proxy.ModelIdentifier" uuid="a8e466c6-b4c3-45f1-b17b-6aa5c33cefe1">
+    <URI>EPS_Profile_completed</URI>
+    <modelType>PROFILE_MODEL</modelType>
+  </systemcomposer.services.proxy.ModelIdentifier>
   <systemcomposer.property.UnitQueryClientWrapper type="systemcomposer.property.UnitQueryClientWrapper" uuid="e3b50563-1a08-49e8-8a43-82c7c7d1f118"/>
+  <systemcomposer.services.proxy.WorkspaceWrapper type="systemcomposer.services.proxy.WorkspaceWrapper" uuid="a23fd64d-b3fb-4823-a597-2d2cce5161c1"/>
   <systemcomposer.services.proxy.ModelResolver type="systemcomposer.services.proxy.ModelResolver" uuid="622c1ff0-1d89-4217-a4f7-5d029d5739ff">
     <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="10350198-af5d-448e-a6ce-f051c5ee1d32">
       <Source type="systemcomposer.services.proxy.ProxySource" uuid="86dd41da-4afe-4eb8-a6e5-ffab94f3e7b3"/>
