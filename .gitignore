@@ -4,3 +4,22 @@ __pycache__/
 ~$*
 *.autosave
 *.asv
+.openbitfun/
+
+# MATLAB source scripts are kept in the local development workspace only.
+*.m
+**/scripts/
+
+# Workshop presentation decks are distributed separately.
+*.pptx
+/*.docx
+
+# Local structural-verification exports and notes are not repository artifacts.
+/VERIFICATION_NOTES.md
+/artifacts/matrix_*.csv
+/artifacts/requirements_catalog.csv
+/artifacts/trace_chains.csv
+/artifacts/verification_report.json
+
+# Workshop recording outline is maintained locally, not distributed in Git.
+/BACKUP_RECORDING_SCRIPT.md

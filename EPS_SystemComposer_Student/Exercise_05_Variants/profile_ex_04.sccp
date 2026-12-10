@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/meta/19700101 http://schema.mathworks.com/mf0/systemcomposer_property/2.13 http://schema.mathworks.com/mf0/systemcomposer_services_proxy/1.2">
+  <systemcomposer.profile.Profile type="systemcomposer.profile.Profile" uuid="972f1fa1-51fa-46f2-b937-9425fe1deeba">
+    <prototypes type="systemcomposer.profile.Prototype" uuid="452e29f9-3c15-4e57-b0ce-c8eceb48429f">
+      <appliesTo>Component</appliesTo>
+      <componentHeaderColor type="systemcomposer.profile.RGBValueStruct">
+        <RED>192</RED>
+      </componentHeaderColor>
+      <p_Name>SoftwareFunction</p_Name>
+      <defaultStereotypeMap type="systemcomposer.profile.DefaultStereotypeMap" uuid="370d2f3e-82eb-4189-a5be-0dfd75f952df"/>
+      <metaAttributes type="mf.zero.meta.AttributeMap" uuid="ab174cc8-1bb4-44d0-9991-f31cdddb67a0"/>
+      <propertySet type="systemcomposer.property.PropertySet" uuid="0377e4aa-97ec-4287-9302-dccbf3de8ffd">
+        <properties type="systemcomposer.property.PropertyDefinition" uuid="b9048eab-74e5-462c-8f9f-fee86bb26855">
+          <currentVersionId>09cc7ed0-e234-444e-9f7d-e2e0dd4c3d05</currentVersionId>
+          <p_Name>ASIL_Level</p_Name>
+          <defaultValue type="systemcomposer.property.Value" uuid="55ea33da-608b-4b31-858f-885f8a1d693a">
+            <storedExpression>&apos;QM&apos;</storedExpression>
+            <valueTypeProxy type="systemcomposer.services.proxy.ProxySource" uuid="835837f2-dd7c-4005-a1d5-bfae0e7ca20f">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="2409acb8-91c1-43ea-b12b-d40c3c6dd192"/>
+              <realElement type="systemcomposer.property.Value" uuid="55ea33da-608b-4b31-858f-885f8a1d693a"/>
+            </valueTypeProxy>
+          </defaultValue>
+          <ownedType type="systemcomposer.property.StringType" uuid="92be19d2-60cf-4922-954b-7a5446771d8c">
+            <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="8728ff0a-cc4f-4706-a101-565852a434d4">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="dab6727e-4a6c-4e0a-8f1d-7bda3ee9584c"/>
+              <realElement type="systemcomposer.property.StringType" uuid="92be19d2-60cf-4922-954b-7a5446771d8c"/>
+            </typeProxy>
+            <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="9457a0b8-2601-4c9c-9170-ce1badacb2e6"/>
+          </ownedType>
+          <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="d9ff0b14-e0a0-4cad-b278-668140fc2af2">
+            <Proxy type="systemcomposer.services.proxy.BidirectionalProxy" uuid="7244549c-3467-45da-8069-39432af85ce1"/>
+            <realElement type="systemcomposer.property.PropertyDefinition" uuid="b9048eab-74e5-462c-8f9f-fee86bb26855"/>
+          </typeProxy>
+          <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="d93526fc-9c67-4af2-9d33-ef1201c9eee3"/>
+        </properties>
+        <properties type="systemcomposer.property.PropertyDefinition" uuid="30672e6d-e1e8-4f40-9524-07e76a34ec70">
+          <currentVersionId>3dadf010-6ff3-439a-97a6-64b96b7bb8e3</currentVersionId>
+          <p_Index>1</p_Index>
+          <p_Name>ExecutionRate_ms</p_Name>
+          <defaultValue type="systemcomposer.property.Value" uuid="c91f2d75-dae1-4b36-8a85-14aabff3a558">
+            <storedExpression>10</storedExpression>
+            <valueTypeProxy type="systemcomposer.services.proxy.ProxySource" uuid="afd72230-e932-47aa-84d7-a52b0b447b9b">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="5c9c72a4-f72f-47e8-86a5-a774eeae698a"/>
+              <realElement type="systemcomposer.property.Value" uuid="c91f2d75-dae1-4b36-8a85-14aabff3a558"/>
+            </valueTypeProxy>
+          </defaultValue>
+          <ownedType type="systemcomposer.property.FloatType" uuid="329e64d7-26e1-4b5e-83cf-4df391b1f9e2">
+            <unitChecker type="systemcomposer.property.UnitQueryClientWrapper" uuid="e559036c-c419-46da-96df-8a420f13cb9d"/>
+            <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="12b35e66-8d19-4924-a426-569b7d152323">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="ce293eaf-a2b0-4cfb-abcf-21f2ffbb6777"/>
+              <realElement type="systemcomposer.property.FloatType" uuid="329e64d7-26e1-4b5e-83cf-4df391b1f9e2"/>
+            </typeProxy>
+            <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="0c32a246-24de-4f35-a467-0fccb43ca215"/>
+          </ownedType>
+          <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="1e955e30-c65d-421d-a5e4-6fe35b623ae4">
+            <Proxy type="systemcomposer.services.proxy.BidirectionalProxy" uuid="de73f015-5130-4d15-8eb8-66f6e3bb5e80"/>
+            <realElement type="systemcomposer.property.PropertyDefinition" uuid="30672e6d-e1e8-4f40-9524-07e76a34ec70"/>
+          </typeProxy>
+          <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="1db13435-8312-4c6a-be78-584a88517532"/>
+        </properties>
+        <p_Name>SoftwareFunction</p_Name>
+        <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="96981c64-9480-48fb-bb0e-dddce61123e2"/>
+      </propertySet>
+      <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="45911a07-c0ef-460a-aca9-d10d419fbf34"/>
+    </prototypes>
+    <prototypes type="systemcomposer.profile.Prototype" uuid="dc80b93b-6152-43b4-9154-8b92f254e696">
+      <appliesTo>Component</appliesTo>
+      <componentHeaderColor type="systemcomposer.profile.RGBValueStruct">
+        <BLUE>49</BLUE>
+        <GREEN>125</GREEN>
+        <RED>237</RED>
+      </componentHeaderColor>
+      <p_Name>SoftwareSubsystem</p_Name>
+      <defaultStereotypeMap type="systemcomposer.profile.DefaultStereotypeMap" uuid="5a2c2850-9013-4a0b-9096-c3884e1a9a5d"/>
+      <metaAttributes type="mf.zero.meta.AttributeMap" uuid="a350f4cd-e404-45a1-8579-f44c55313760"/>
+      <propertySet type="systemcomposer.property.PropertySet" uuid="58efa998-6dad-4f48-9155-0867ef2f89cf">
+        <properties type="systemcomposer.property.PropertyDefinition" uuid="34728537-fd85-4293-b370-c167e20cf6ae">
+          <currentVersionId>1d6929ad-1f50-4c1e-a176-c0a3dedda7dd</currentVersionId>
+          <p_Name>ASIL_Level</p_Name>
+          <defaultValue type="systemcomposer.property.Value" uuid="a77e4f3a-f0e9-486c-97c2-16fe0f207056">
+            <storedExpression>&apos;QM&apos;</storedExpression>
+            <valueTypeProxy type="systemcomposer.services.proxy.ProxySource" uuid="6cc77d41-ebde-4a48-9cf6-aa3cf0962fd2">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="38e73a3a-41a4-4cc8-abc2-01a5ef5edb87"/>
+              <realElement type="systemcomposer.property.Value" uuid="a77e4f3a-f0e9-486c-97c2-16fe0f207056"/>
+            </valueTypeProxy>
+          </defaultValue>
+          <ownedType type="systemcomposer.property.StringType" uuid="e0410796-d34f-4647-bf47-2af39551694b">
+            <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="c5b387a7-fa9a-45bd-aade-1bab5866dc6f">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="dab6727e-4a6c-4e0a-8f1d-7bda3ee9584c"/>
+              <realElement type="systemcomposer.property.StringType" uuid="e0410796-d34f-4647-bf47-2af39551694b"/>
+            </typeProxy>
+            <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="7f632616-830e-436f-9f68-c74eb0b70631"/>
+          </ownedType>
+          <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="8ba42f97-c377-400c-a176-75380f271436">
+            <Proxy type="systemcomposer.services.proxy.BidirectionalProxy" uuid="55b604cb-e310-44ef-a56e-af454e8f5262"/>
+            <realElement type="systemcomposer.property.PropertyDefinition" uuid="34728537-fd85-4293-b370-c167e20cf6ae"/>
+          </typeProxy>
+          <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="a9286594-83aa-499b-99dc-70c364d19314"/>
+        </properties>
+        <properties type="systemcomposer.property.PropertyDefinition" uuid="e2137163-515a-40ae-878d-0290e6a1a4fa">
+          <currentVersionId>d6eabbc2-7215-4e98-b833-ec1e7d50d2e9</currentVersionId>
+          <p_Index>1</p_Index>
+          <p_Name>Owner</p_Name>
+          <defaultValue type="systemcomposer.property.Value" uuid="068c2b19-27fb-4f5f-ab36-17cb6140bb85">
+            <storedExpression>&apos;Controls Team&apos;</storedExpression>
+            <valueTypeProxy type="systemcomposer.services.proxy.ProxySource" uuid="f2c7df41-d568-41dd-a79c-6644291c5f94">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="3443211c-c861-456a-8d1e-1295a00eb5b2"/>
+              <realElement type="systemcomposer.property.Value" uuid="068c2b19-27fb-4f5f-ab36-17cb6140bb85"/>
+            </valueTypeProxy>
+          </defaultValue>
+          <ownedType type="systemcomposer.property.StringType" uuid="6879400d-6f45-4404-9fa7-289d02778d3f">
+            <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="911fbf6d-b3bc-4168-8d28-07ef5aca3ab7">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="dab6727e-4a6c-4e0a-8f1d-7bda3ee9584c"/>
+              <realElement type="systemcomposer.property.StringType" uuid="6879400d-6f45-4404-9fa7-289d02778d3f"/>
+            </typeProxy>
+            <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="e601e074-caca-440b-80e8-03555685f984"/>
+          </ownedType>
+          <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="d8f9a1d9-3a03-4234-95f1-819497515b19">
+            <Proxy type="systemcomposer.services.proxy.BidirectionalProxy" uuid="3da9cafb-0997-463d-94dc-adae6c32d756"/>
+            <realElement type="systemcomposer.property.PropertyDefinition" uuid="e2137163-515a-40ae-878d-0290e6a1a4fa"/>
+          </typeProxy>
+          <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="dca7c92a-5704-4f5c-aa11-24ccf2a37bd1"/>
+        </properties>
+        <properties type="systemcomposer.property.PropertyDefinition" uuid="9af6f428-e0ce-46a9-97b2-273fbbad099f">
+          <currentVersionId>06e945b3-5446-43c1-8c35-889ecfa15074</currentVersionId>
+          <p_Index>2</p_Index>
+          <p_Name>EstimatedEffort_PersonDays</p_Name>
+          <defaultValue type="systemcomposer.property.Value" uuid="76711e77-94f3-4a48-b54b-328108b1ba77">
+            <storedExpression>5</storedExpression>
+            <valueTypeProxy type="systemcomposer.services.proxy.ProxySource" uuid="b7f21311-1ce5-4f87-b1ad-22dc5611af8a">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="a612d737-a306-4146-be47-f9898874da1a"/>
+              <realElement type="systemcomposer.property.Value" uuid="76711e77-94f3-4a48-b54b-328108b1ba77"/>
+            </valueTypeProxy>
+          </defaultValue>
+          <ownedType type="systemcomposer.property.FloatType" uuid="d104dbb1-78ab-4de9-a6e4-1cdd63467447">
+            <unitChecker type="systemcomposer.property.UnitQueryClientWrapper" uuid="e559036c-c419-46da-96df-8a420f13cb9d"/>
+            <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="30b829e1-75ce-4790-b629-090a649a2ab8">
+              <Proxy type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="ce293eaf-a2b0-4cfb-abcf-21f2ffbb6777"/>
+              <realElement type="systemcomposer.property.FloatType" uuid="d104dbb1-78ab-4de9-a6e4-1cdd63467447"/>
+            </typeProxy>
+            <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="5ffbc35f-cd98-4f54-9a52-6f608f759ba2"/>
+          </ownedType>
+          <typeProxy type="systemcomposer.services.proxy.ProxySource" uuid="d5055002-d7bd-49e8-b23e-821edc285cf4">
+            <Proxy type="systemcomposer.services.proxy.BidirectionalProxy" uuid="543bf833-6516-4d02-9256-597b55a0572d"/>
+            <realElement type="systemcomposer.property.PropertyDefinition" uuid="9af6f428-e0ce-46a9-97b2-273fbbad099f"/>
+          </typeProxy>
+          <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="66e3d37c-6590-42a3-884a-c1b87e654919"/>
+        </properties>
+        <p_Name>SoftwareSubsystem</p_Name>
+        <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="23f77661-d5b2-4327-9787-aaac85dbb99b"/>
+      </propertySet>
+      <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="2408c5f0-4f02-44a8-9004-2e4a6e2cc496"/>
+    </prototypes>
+    <valueTypes type="systemcomposer.property.BooleanType" uuid="1ac2018b-3c30-4abf-8b62-02ca365b1f0a">
+      <p_Name>boolean</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.FloatType" uuid="9cf0b79b-8e24-4872-b6d1-c50df6523d15">
+      <max>1.7976931348623157e+308</max>
+      <min>-1.7976931348623157e+308</min>
+      <p_Name>double</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="3e2eb810-119e-4129-a6a8-0b0f90765229">
+      <max>32767</max>
+      <min>-32768</min>
+      <p_Name>int16</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="1b838b95-8b47-49a7-8ed0-974a90c45892">
+      <max>2147483647</max>
+      <min>-2147483648</min>
+      <p_Name>int32</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="6eaf28dd-efae-4545-b673-9cfcad336789">
+      <max>9223372036854775807</max>
+      <min>-9223372036854775808</min>
+      <p_Name>int64</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="31ea5b43-97e4-4d44-a66a-7899b3d1ee19">
+      <max>127</max>
+      <min>-128</min>
+      <p_Name>int8</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.FloatType" uuid="4674bbe5-edd6-4aec-9f44-1da77190c762">
+      <max>3.4028234663852886e+38</max>
+      <min>-3.4028234663852886e+38</min>
+      <p_Name>single</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.StringType" uuid="b99b696e-1a48-4480-8ce1-9ba15c063a73">
+      <p_Name>string</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.StringArrayType" uuid="ea7a268f-051e-46c5-8f69-cb420deb3463">
+      <p_Name>stringArray</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="fb59d92c-47cd-4eea-b5d0-3f6dc7139350">
+      <max>65535</max>
+      <min>0</min>
+      <p_Name>uint16</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="8e65c80d-42d5-47d8-af9d-01792dd7a021">
+      <max>4294967295</max>
+      <min>0</min>
+      <p_Name>uint32</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="a5c2596e-153c-43e7-be3e-d6883c41043c">
+      <max>9223372036854775807</max>
+      <min>0</min>
+      <p_Name>uint64</p_Name>
+    </valueTypes>
+    <valueTypes type="systemcomposer.property.IntegerType" uuid="37096de9-d634-4935-abb2-bc9a3a486622">
+      <max>255</max>
+      <min>0</min>
+      <p_Name>uint8</p_Name>
+    </valueTypes>
+    <p_Name>profile_ex_04</p_Name>
+    <elemProxy type="systemcomposer.services.proxy.ProxyTarget" uuid="8b6318ae-c8bc-4fff-9c2f-b036e6d6279f"/>
+  </systemcomposer.profile.Profile>
+  <systemcomposer.services.proxy.ModelIdentifier type="systemcomposer.services.proxy.ModelIdentifier" uuid="ecae700d-bc70-4ea0-a203-d31c451c29f0">
+    <URI>profile_ex_04</URI>
+    <modelType>PROFILE_MODEL</modelType>
+  </systemcomposer.services.proxy.ModelIdentifier>
+  <systemcomposer.property.UnitQueryClientWrapper type="systemcomposer.property.UnitQueryClientWrapper" uuid="e559036c-c419-46da-96df-8a420f13cb9d"/>
+  <systemcomposer.services.proxy.WorkspaceWrapper type="systemcomposer.services.proxy.WorkspaceWrapper" uuid="2967ead5-8e74-43c1-aa53-d0431269190d"/>
+  <systemcomposer.services.proxy.ModelResolver type="systemcomposer.services.proxy.ModelResolver" uuid="f9534b40-e5c7-4bfe-9ef8-da9f8c4a8559">
+    <Proxies type="systemcomposer.services.proxy.BidirectionalProxy" uuid="de73f015-5130-4d15-8eb8-66f6e3bb5e80">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="1e955e30-c65d-421d-a5e4-6fe35b623ae4"/>
+      <TargetId>0c32a246-24de-4f35-a467-0fccb43ca215</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="5c9c72a4-f72f-47e8-86a5-a774eeae698a">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="afd72230-e932-47aa-84d7-a52b0b447b9b"/>
+      <TargetId>329e64d7-26e1-4b5e-83cf-4df391b1f9e2</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.BidirectionalProxy" uuid="543bf833-6516-4d02-9256-597b55a0572d">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="d5055002-d7bd-49e8-b23e-821edc285cf4"/>
+      <TargetId>5ffbc35f-cd98-4f54-9a52-6f608f759ba2</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="3443211c-c861-456a-8d1e-1295a00eb5b2">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="f2c7df41-d568-41dd-a79c-6644291c5f94"/>
+      <TargetId>6879400d-6f45-4404-9fa7-289d02778d3f</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.BidirectionalProxy" uuid="55b604cb-e310-44ef-a56e-af454e8f5262">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="8ba42f97-c377-400c-a176-75380f271436"/>
+      <TargetId>7f632616-830e-436f-9f68-c74eb0b70631</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="2409acb8-91c1-43ea-b12b-d40c3c6dd192">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="835837f2-dd7c-4005-a1d5-bfae0e7ca20f"/>
+      <TargetId>92be19d2-60cf-4922-954b-7a5446771d8c</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.BidirectionalProxy" uuid="7244549c-3467-45da-8069-39432af85ce1">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="d9ff0b14-e0a0-4cad-b278-668140fc2af2"/>
+      <TargetId>9457a0b8-2601-4c9c-9170-ce1badacb2e6</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="ce293eaf-a2b0-4cfb-abcf-21f2ffbb6777">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="12b35e66-8d19-4924-a426-569b7d152323"/>
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="30b829e1-75ce-4790-b629-090a649a2ab8"/>
+      <TargetId>9cf0b79b-8e24-4872-b6d1-c50df6523d15</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="dab6727e-4a6c-4e0a-8f1d-7bda3ee9584c">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="8728ff0a-cc4f-4706-a101-565852a434d4"/>
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="c5b387a7-fa9a-45bd-aade-1bab5866dc6f"/>
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="911fbf6d-b3bc-4168-8d28-07ef5aca3ab7"/>
+      <TargetId>b99b696e-1a48-4480-8ce1-9ba15c063a73</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="a612d737-a306-4146-be47-f9898874da1a">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="b7f21311-1ce5-4f87-b1ad-22dc5611af8a"/>
+      <TargetId>d104dbb1-78ab-4de9-a6e4-1cdd63467447</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.UnidirectionalProxy" uuid="38e73a3a-41a4-4cc8-abc2-01a5ef5edb87">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="6cc77d41-ebde-4a48-9cf6-aa3cf0962fd2"/>
+      <TargetId>e0410796-d34f-4647-bf47-2af39551694b</TargetId>
+    </Proxies>
+    <Proxies type="systemcomposer.services.proxy.BidirectionalProxy" uuid="3da9cafb-0997-463d-94dc-adae6c32d756">
+      <Source type="systemcomposer.services.proxy.ProxySource" uuid="d8f9a1d9-3a03-4234-95f1-819497515b19"/>
+      <TargetId>e601e074-caca-440b-80e8-03555685f984</TargetId>
+    </Proxies>
+  </systemcomposer.services.proxy.ModelResolver>
+  <systemcomposer.services.proxy.WorkspaceWrapper type="systemcomposer.services.proxy.WorkspaceWrapper" uuid="4818061b-137e-4458-9e69-f80616853d5a"/>
+</MF0>
